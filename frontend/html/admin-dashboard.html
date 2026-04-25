@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Cafeteria</title>
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <section class="sidebar-header">
+                <img src="../img/coffeIMG.png" alt="Logo Café">
+                <h2>Café Admin</h2>
+            </section>
+            <nav>
+                <ul>
+                    <li class="active">Estoque</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <header>
+                <h1>Gerenciamento</h1>
+                <a href="../html/cardapio.html" id="btn-logout" class="btn-logout-link">Sair</a>
+            </header>
+
+            <section class="form-container">
+                <h3>Cadastrar Novo Item</h3>
+                <form id="form-produto" enctype="multipart/form-data">
+                    <div class="input-group">
+                        <input type="text" id="nome" name="nome" placeholder="Nome do Produto" required>
+                        <select id="categoria" name="categoria" required>
+                            <option value="" disabled selected>Categoria</option>
+                            <option value="Bebidas">Bebidas</option>
+                            <option value="Doces">Doces</option>
+                            <option value="Salgados">Salgados</option>
+                            <option value="Cafés">Cafés</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <input type="number" step="0.01" inputmode="decimal" id="preco_venda" name="preco_venda" placeholder="Venda (R$)" required>
+                        <input type="number" step="0.01" inputmode="decimal" id="preco_custo" name="preco_custo" placeholder="Custo (R$)">
+                    </div>
+                    <div class="input-group">
+                        <input type="number" id="estoque" name="estoque" placeholder="Estoque" required>
+                        <div class="file-input-wrapper">
+                            <input type="file" id="imagem" name="imagem" accept="image/*" required>
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <textarea name="descricao" id="descricao" placeholder="Descrição do produto" rows="3"></textarea>
+                    </div>
+                    <button type="button" class="btn-save">Salvar Produto</button>
+                </form>
+            </section>
+
+            <section class="table-container">
+                <div class="responsive-table">
+                    <table id="tabela-produtos">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Produto</th>
+                                <th>Categoria</th>
+                                <th>Venda</th>
+                                <th>Custo</th>
+                                <th>Margem</th>
+                                <th>Estoque</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody id="lista-produtos"></tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="../js/admin-dashboard.js" type="module"></script>
+</body>
+</html>

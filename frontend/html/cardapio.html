@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio - Villa Do Café</title>
+    <link rel="icon" href="../img/coffeIMG.png" type="img/png">
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-brands/css/uicons-brands.css'>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
+    <link rel="stylesheet" href="../css/geral.css">
+    <link rel="stylesheet" href="../css/cardapio.css">
+</head>
+<body>
+    <header class="header">
+        <section class="flexMaior">
+            <img src="../img/coffeIMG.png" alt="" id="imagem">
+            <section class="textoCafe">VILLA DO CAFÉ</section> 
+        </section>
+        <section class="flexMenor">
+            <nav class="nav">
+                <section class="linksMaior">
+                    <a href="../../index.html" class="linksHeader">Home</a>
+                    <a href="sobre.html" class="linksHeader">Sobre</a>
+                    <a href="cardapio.html" class="linksHeader">Cardápio</a>
+                    <a href="" class="linksHeader">Pedido</a>
+                    <i class="fi fi-brands-instagram" id="brands-instagram"></i>
+                    <i class="fi fi-brands-whatsapp" id="brands-whatsapp"></i>
+                    <i class="fi fi-brands-facebook" id="brands-facebook"></i>
+                </section>
+                <section class="linksMenor">
+                    <button onclick="menu.hidden^=1" id="btnResp">☰</button>
+                    <ul id="menu" hidden>
+                        <a href="../../index.html">Home</a>
+                        <a href="sobre.html">Sobre</a>
+                        <a href="cardapio.html">Cardápio</a>
+                        <a href="#">Pedido</a>
+                    </ul>
+                </section>
+            </nav>
+        </section>
+    </header>
+
+    <section class="position-Fixed">
+        <a href="" target="_blank"><i class="fi fi-brands-whatsapp" id="fixed-whatsapp"></i></a>
+        <a href="" target="_blank"><i class="fi fi-brands-facebook" id="fixed-facebook"></i></a>
+        <a href="https://www.instagram.com/villadocafemedianeira/" target="_blank"><i class="fi fi-brands-instagram" id="fixed-instagram"></i></a>
+        <a href="html/cardapio.html" target="_blank"><i class="fi fi-rr-menu-food" id="fixed-menu-food"></i></a>
+    </section>
+
+    <main>
+    <img src="../img/cafeteriaBackGround.jpg" alt="Banner" id="imgMain">
+
+    <section class="mainCardapio">
+        <section class="escolherCategoria">
+            <button onclick="filtrar('Salgados')">SALGADOS</button>
+            <button onclick="filtrar('Doces')">DOCES</button>
+            <button onclick="filtrar('Bebidas')">BEBIDAS</button>
+            <button onclick="filtrar('Cafés')">CAFÉS</button>
+        </section>
+
+        <div id="cardapio-geral" class="grade-cardapio"></div>
+    </section>
+</main>
+
+    <footer>
+        <section class="horarios">
+            <h3>HORÁRIOS</h3>
+            <p>--------------------------</p>
+            <p>Seg. a Sábado <br> 7:30 às 19:30hs</p>
+            <p>--------------------------</p>
+            <p>Domingos e feriados <br> 8 às 18hs</p>
+            <p>--------------------------</p>
+            <p>Fechamos em alguns feriados</p>
+            <p>--------------------------</p>
+        </section>
+        <section class="flexFooter">
+            <section class="endereco">
+                <h1>ENDEREÇO</h1>
+                <section class="enderecoParagrafos">
+                    <p>Rua Minuano, 937</p>
+                    <p>Medianeira - PR</p>
+                    <p>CEP: 85.884-000</p>
+                </section>
+            </section>
+            <section class="redesSociais">
+                <h2 id="h2RedesSociais">REDES SOCIAIS</h2>
+                <section class="redes">
+                    <i class="fi fi-brands-instagram" id="brands-instagramR"></i>
+                    <i class="fi fi-brands-facebook" id="brands-facebookR"></i>
+                </section>
+                <br><br>
+                <section class="whatsapp">
+                    <h3>FALE CONOSCO</h3>
+                    <p>(42) 99999-9999</p>
+                </section>
+                <br><br><br><br><br>
+            </section>
+        </section>
+    </footer>
+   
+    <script type="module" src="../js/cardapio.js"></script>
+</body>
+</html>
