@@ -80,5 +80,6 @@ node --watch server.js
 * `/uploads`: Pasta onde as imagens dos produtos são armazenadas.
 
 ---
+**[Link para ver o resultado](https://www.linkedin.com/feed/update/urn:li:activity:7450970638288044032/)**
 
 **Desenvolvido por João Guilherme Dorini** _Estudante de Análise e Desenvolvimento de Sistemas_
